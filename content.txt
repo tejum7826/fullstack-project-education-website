@@ -1,0 +1,155 @@
+EduGo E-learning landing page
+
+Home
+Categories
+Courses
+About
+Testimonials
+Sign in
+Sign up
+
+20% discount on every classes
+Learn new skills with top educators
+If you’re looking for the best courses, you’re in the right place. Learn practical skills from top educators and take the next step toward achieving your goals today!
+Get Started
+
+
+CATEGORIES
+Top Categories
+
+Explore our most popular categories and discover courses designed to help you master new skills and achieve your goals. From tech to creativity, there’s something for everyone!
+
+Graphic Design
+10k+  learners
+
+Video editing
+15k+  learners
+
+Data science
+5k+  learners
+
+Digital marketing
+14k+  learners
+
+Music production
+7k+  learners
+
+Web development
+27k+  learners
+
+COURSES
+Our Most popular Courses
+
+Course 01
+Best seller
+Intermediate
+Full-Stack Web Development
+26h 50m
+5k+ learners
+4.7/5
+More info
+Get Started
+
+Course 02
+Beginner
+UI/UX Design Essentials
+15h 25m
+25k+ learners
+4.7/5
+
+Course 03
+Beginner
+Digital Illustration for Beginners
+10h
+9.6k+
+4.7/5
+
+Course 04
+Beginner
+Introduction to Python Programming
+26h 30m
+15k+ learners
+4.7/5
+
+Course 05
+Beginner
+2D Animation Basics
+32h 50m
+5k+ learners
+4.7/5
+
+Course 06
+Advanced
+Game Development with Unity
+50h 20m
+20k+ learners
+4.7/5
+
+Course 07
+Intermediate
+Photography and Editing
+16h 50m
+4k+ learners
+4.7/5
+
+Course 08
+Beginner
+Graphic Design Masterclass
+8h 20m
+34k+ learners
+4.7/5
+
+Browse More
+
+
+
+ABOUT US
+for nearly two decades,we’ve been dedicated to helping students achieve their full potential.
+
+Empowering Students Since 2003
+For over 20 years,we’ve been empowering learners to reach their full potential. with a proven track record of helping over 85% of our students land their dream jobs,we’re committed to providing top-notch education and fostering a strong community of learners.
+
+2k+
+Skilled Trainer
+
+72k+
+Student Learning
+
+20+
+Years of experience
+
+TESTIMONIALS
+What Our students say
+
+– Sarah Johnson, Software Engineer
+"Thanks to Edugo, I secured my dream job in just a few months. The guidance and practical skills I gained here changed my life for the better!" 
+
+– Ahmed Ali, Data Analyst
+"This platform gave me the confidence and skills I needed to advance in my career. It's more than just learning – it's about building a brighter future!" 
+
+– Priya Patel, Graphic Designer
+"I can't thank Edugo  enough. The lessons were clear, and the support was incredible. Now, I’m living my dream life!" 
+
+
+Sign up for updates & Newsletter
+Email
+
+
+For over 20 years,we’ve been empowering learners to reach their full potential.
+Company
+About
+Careers
+Press
+
+Community
+Team Plans
+Schoolarships
+Students
+Blog
+
+Contact Us
+Toronto, Canada
+Edugo@edu.com
++1 (416) 555-1234
+
+&copy; Copyright <span id="date"></span> by keencoding. All right reserved.
